@@ -11,9 +11,9 @@ locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Your Name / Site Title"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+name                     : &name "Sierra Elmore"
+description              : &description "Sierra Elmore's Academic Portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+url                      : https://sierraelmore.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "sierraelmore.github.io" # the subpath of your site, e.g. "/blog"
 repository               : "sierraelmore/sierraelmore.github.io"
@@ -24,13 +24,13 @@ repository               : "sierraelmore/sierraelmore.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
-  pronouns         : # example: "she/her"  
+  name             : "Sierra Elmore"
+  pronouns         : "she/her"  
   bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
+  location         : "Pennsylvania"
   employer         : "Red Brick University"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "sierraelmorewrites@gmail.com" 
 
   # Academic websites
   academia         : # URL
@@ -64,24 +64,17 @@ author:
   goodreads        : # Username
   google_plus      : # Username
   keybase          : # Username
-  instagram        : # Username
+  instagram        : # bysierraelmore
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : # sierraelmore
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
-  substack         : # versionctrl  
+  substack         : # "versionctrl.substack.com" 
   soundcloud       : # Username
-  steam            : # Username
   telegram         : # URL
-  tumblr           : # Username
   twitter          : # Username for X / Twitter
-  vine             : # Username
-  weibo            : # Username
-  wikipedia        : # Username
-  xing             : # Username
   youtube          : # Username
-  zhihu            : # Username
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
